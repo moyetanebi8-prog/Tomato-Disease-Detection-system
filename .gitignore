@@ -1,0 +1,60 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Production build files
+frontend/dist/
+frontend/build/
+
+# Dataset files
+dataset/raw/
+dataset/processed/
+dataset/split/
+
+# Trained model files
+saved_models/
+*.keras
+*.h5
+*.weights.h5
+
+# Training outputs and logs
+training/logs/
+training/outputs/
+logs/
+*.log
+
+# Large transfer archives
+*.zip
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Python environment and build files
+.python-version
+.pyright/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
